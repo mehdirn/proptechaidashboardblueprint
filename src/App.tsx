@@ -30,7 +30,7 @@ function App() {
             {/* لوگو برند */}
             <div className='flex items-center gap-2'>
               <span className='font-black text-lg bg-clip-text text-transparent bg-linear-to-l from-zinc-900 to-zinc-600 dark:from-white dark:to-zinc-400'>
-                Divar AI | املاک مهدی دریس کردان
+                Divar AI | املاک کردان
               </span>
             </div>
           </div>
